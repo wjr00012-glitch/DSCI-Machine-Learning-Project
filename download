@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+audio/data/*
+!audio/data/barbie/
+!audio/data/puppy/
+audio/data/barbie/*
+audio/data/puppy/*
+*/outputs/
